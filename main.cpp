@@ -13,8 +13,7 @@
 #include <vector>
 
 #define LOG(...) __android_log_print(ANDROID_LOG_INFO, "YarnsMenu", __VA_ARGS__)
-extern "C" int DobbyHook(void* address, void* replace, void** origin);
-
+extern "C" void* A64HookFunction(void* symbol, void* replace, void** result);
 // ===================== GAME-SPECIFIC NAMES (edit to match your game) =====================
 static const char* HOOK_CLASS   = "GorillaLocomotion.Player";   // class with a per-frame method
 static const char* HOOK_METHOD  = "Update";
